@@ -1,8 +1,8 @@
 <div align="center">
 
-# Instagram Patch
+# Instagram Patch for Android
 
-**An Android patch build combining HushGram, Piko, and southstar21's patches.**
+**An unofficial Android Instagram patch build combining HushGram, Piko, and southstar21's patches for more control over privacy, customization, playback, feeds, and media.**
 
 [Releases](https://github.com/sonu-999/instagram-patch/releases) · [Report an issue](https://github.com/sonu-999/instagram-patch/issues)
 
@@ -14,7 +14,9 @@
 
 ## About
 
-Instagram Patch combines patches for an Android-focused build with options for playback quality, interface customization, privacy, media handling, feed controls, and more.
+Make your Instagram experience your own. Instagram Patch brings together community patches for Android with options to personalize the interface, tune playback, shape how you browse the feed and Reels, manage privacy, and handle media. Explore custom themes and fonts, anonymous viewing options, feed controls, and media downloads in one patch build.
+
+Built for Android users who want a more customizable Instagram experience. Features depend on the included upstream patches and app version; check the patch notes and release details before installing.
 
 ## Patch notes
 
