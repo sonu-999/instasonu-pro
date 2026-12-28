@@ -2,7 +2,7 @@
 
 # Instagram Patch
 
-**An Android patch build combining the Piko and South Star patches.**
+**An Android patch build combining HushGram, Piko, and southstar21's patches.**
 
 [Releases](https://github.com/sonu-999/instagram-patch/releases) · [Report an issue](https://github.com/sonu-999/instagram-patch/issues)
 
@@ -12,11 +12,101 @@
 
 ## About
 
-Instagram Patch brings the Piko patch and South Star patch together in one Android-focused project. Release notes will describe the contents and compatibility of each published build.
+Instagram Patch combines patches for an Android-focused build with options for playback quality, interface customization, privacy, media handling, feed controls, and more.
+
+## Patch notes
+
+### Instagram
+
+### HushGram 0.0.27
+
+- Default playback quality
+
+### Piko 3.13.0
+
+- Add settings
+- Change app icon
+- Change like animation
+- Copy comment
+- Copy media comment
+- Custom emoji font
+- Custom font
+- Custom sharing domain
+- Customise story ring size
+- Customise story timestamp
+- Customize navigation bar
+- Disable Play Store updates
+- Disable Reels scrolling
+- Disable ads
+- Disable comments
+- Disable disappearing messages swipe
+- Disable discover people
+- Disable double tap like
+- Disable explore
+- Disable feed auto-refresh
+- Disable highlights
+- Disable screenshot detection
+- Disable stories
+- Disable story flipping
+- Disable swipe to create
+- Disable swipe-up quick reactions
+- Disable typing status
+- Disable video autoplay
+- Download media
+- Download voice message
+- External downloader
+- Filter stories
+- Focus Lock
+- Friendship status indicator
+- Hidden chats
+- Hide Reels comment bar
+- Hide feed posts
+- Hide follow button
+- Hide group creation button on sharesheet
+- Hide hidden requests
+- Hide like buttons
+- Hide notes tray
+- Hide reshare button
+- Hide save buttons
+- Hide share button
+- Hide stories tray
+- Hide suggested content
+- Improve image viewing
+- Inbox lock
+- Limit feed to following profiles
+- Loop story
+- Make ephemeral media permanent
+- Mark chat as read manually
+- More options
+- More options on profile
+- Open Reels on Following
+- Open links externally
+- Pause Reels watch history
+- Recommended flags
+- Remove empty bottom space
+- Resume Reels after scrolling
+- Sanitize share links
+- Save Instants
+- Save deleted messages
+- Save media comment
+- Send keyboard GIFs
+- Theme
+- Unlock developer options
+- View DMs anonymously
+- View live anonymously
+- View stories anonymously
+- View story mentions
+
+### southstar21's Patches 1.8.0
+
+- Community
+- Liquid Glass navigation bar
+- Look
+- Remove build expired popup
 
 ## Releases
 
-**No releases have been published yet.** When a build is ready, this section links to the release page, including its version, changes, compatibility notes, and downloadable assets.
+**No releases have been published yet.** When a build is ready, this section will link to its version, changes, compatibility notes, and downloadable assets.
 
 [View all releases →](https://github.com/sonu-999/instagram-patch/releases)
 
