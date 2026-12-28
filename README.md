@@ -8,19 +8,37 @@
 
 [![Get it on Orion Store](https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png)](https://rookieenough.github.io/Orion-Data/app/?id=instasonu-pro)
 
+[Features](#features) · [Screenshots](#screenshots) · [Patch notes](#patch-notes) · [Installation](#installation) · [Support](#support)
+
 </div>
 
 > **Unofficial community project.** This project is not affiliated with, endorsed by, or sponsored by Instagram or Meta.
 
 ## About
 
-Make your Instagram experience your own. Instagram Patch brings together community patches for Android with options to personalize the interface, tune playback, shape how you browse the feed and Reels, manage privacy, and handle media. Explore custom themes and fonts, anonymous viewing options, feed controls, and media downloads in one patch build.
+Make your Instagram experience your own. Instagram Patch brings together HushGram, Piko, and southstar21's community patches for Android, adding extra ways to personalize the interface, tune playback, manage your feed, and handle media.
 
-Built for Android users who want a more customizable Instagram experience. Features depend on the included upstream patches and app version; check the patch notes and release details before installing.
+Built for Android users who want more control and customization. Features depend on the included patches and app version, so check the patch notes and release details before installing.
+
+## Features
+
+- **Make it yours:** themes, fonts, icons, navigation, and story appearance options.
+- **Shape your feed:** controls for Reels, suggested content, autoplay, and feed behavior.
+- **Choose your privacy:** anonymous viewing options and controls for chats and activity.
+- **Keep the good stuff:** media and voice-message download options.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="./Screenshot_20261228_184458.jpg" width="160" alt="Instagram feed with a customized interface" /><br />Interface customization</td>
+    <td align="center"><img src="./Screenshot_20261228_184456.jpg" width="160" alt="Customized Instagram Reels screen" /><br />Reels appearance</td>
+    <td align="center"><img src="./Screenshot_20261228_184452.jpg" width="160" alt="Instagram comments screen with a customized look" /><br />Comments and themes</td>
+    <td align="center"><img src="./Screenshot_20261228_184437.jpg" width="160" alt="Liquid Glass patch settings and preview" /><br />Liquid Glass</td>
+  </tr>
+</table>
 
 ## Patch notes
-
-### Instagram
 
 ### HushGram 0.0.27
 
@@ -114,9 +132,9 @@ Built for Android users who want a more customizable Instagram experience. Featu
 
 [View all releases →](https://github.com/sonu-999/instagram-patch/releases)
 
-## Compatibility and installation
+## Installation
 
-Android version requirements and installation guidance will be documented with each release. Before installing, read the release notes and confirm that the build is intended for your device. Download project builds from the Releases page or Orion Store.
+Get the app from [Orion Store](https://rookieenough.github.io/Orion-Data/app/?id=instasonu-pro), or check [Releases](https://github.com/sonu-999/instagram-patch/releases) for project builds and version notes. Confirm the Android and app compatibility details before installing.
 
 ## Support
 
