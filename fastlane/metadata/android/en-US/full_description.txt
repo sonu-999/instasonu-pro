@@ -1,0 +1,12 @@
+InstaSonu Pro is an unofficial Android Instagram patch build that brings together community patches for more control over your Instagram experience.
+
+Features include:
+• Customize the interface with themes, fonts, icons, and navigation options.
+• Adjust Reels playback and feed behavior.
+• Use privacy options for stories, live streams, chats, and activity.
+• Download media and voice messages.
+• Enable additional appearance options such as Liquid Glass styling.
+
+Features depend on the included patches and the Instagram base-app version. Check the release notes for compatibility and availability before installing.
+
+This is an independent community project and is not affiliated with or endorsed by Instagram or Meta. Instagram is a trademark of Meta Platforms, Inc.

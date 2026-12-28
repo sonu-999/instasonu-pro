@@ -148,3 +148,7 @@ If you run into a problem, [open an issue](https://github.com/sonu-999/instagram
 ## Disclaimer
 
 Instagram is a trademark of Meta Platforms, Inc. This repository is an independent project. Use of modified software may be unsupported and is at your own discretion.
+
+## License
+
+Original project materials are licensed under the GNU General Public License v3.0; see [LICENSE](./LICENSE). Third-party components, trademarks, and materials remain subject to their respective owners' terms.
