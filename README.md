@@ -132,9 +132,14 @@ Built for Android users who want more control and customization. Features depend
 
 [View all releases →](https://github.com/sonu-999/instagram-patch/releases)
 
-## Installation
+## Compatibility & installation
 
-Get the app from [Orion Store](https://rookieenough.github.io/Orion-Data/app/?id=instasonu-pro), or check [Releases](https://github.com/sonu-999/instagram-patch/releases) for project builds and version notes. Confirm the Android and app compatibility details before installing.
+This repository does not yet document a minimum Android version or compatible Instagram base-app version. Check the [Orion Store listing](https://rookieenough.github.io/Orion-Data/app/?id=instasonu-pro) or the notes for the specific [release](https://github.com/sonu-999/instagram-patch/releases) before installing. Make sure your device and Instagram version meet that build's requirements; if compatibility details are missing, ask in an issue before installing.
+
+1. Open the Orion Store listing, or choose a project build from Releases.
+2. Read the build's version notes and compatibility requirements.
+3. Install the compatible build and follow Android's on-screen prompts.
+4. Before updating, check the new release notes for changed requirements.
 
 ## Support
 
