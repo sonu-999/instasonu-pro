@@ -31,10 +31,10 @@ Built for Android users who want more control and customization. Features depend
 
 <table>
   <tr>
-    <td align="center"><img src="./Screenshot_20261228_184458.jpg" width="160" alt="Instagram feed with a customized interface" /><br />Interface customization</td>
-    <td align="center"><img src="./Screenshot_20261228_184456.jpg" width="160" alt="Customized Instagram Reels screen" /><br />Reels appearance</td>
-    <td align="center"><img src="./Screenshot_20261228_184452.jpg" width="160" alt="Instagram comments screen with a customized look" /><br />Comments and themes</td>
-    <td align="center"><img src="./Screenshot_20261228_184437.jpg" width="160" alt="Liquid Glass patch settings and preview" /><br />Liquid Glass</td>
+    <td align="center"><img src="./instasonu-reels-quality.png" width="180" alt="InstaSonu Pro Reels playback quality patch" /><br />Reels Quality</td>
+    <td align="center"><img src="./instasonu-personalization.png" width="180" alt="InstaSonu Pro personalization studio" /><br />Personalization</td>
+    <td align="center"><img src="./instasonu-feature-collage.png" width="180" alt="InstaSonu Pro customization feature collage" /><br />Customization Features</td>
+    <td align="center"><img src="./instasonu-ultimate-patch.png" width="180" alt="InstaSonu Pro ultimate Instagram patch" /><br />Ultimate Patch</td>
   </tr>
 </table>
 
