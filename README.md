@@ -6,6 +6,8 @@
 
 [Releases](https://github.com/sonu-999/instagram-patch/releases) · [Report an issue](https://github.com/sonu-999/instagram-patch/issues)
 
+[![Get it on Orion Store](https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png)](https://rookieenough.github.io/Orion-Data/app/?id=instasonu-pro)
+
 </div>
 
 > **Unofficial community project.** This project is not affiliated with, endorsed by, or sponsored by Instagram or Meta.
@@ -112,7 +114,7 @@ Instagram Patch combines patches for an Android-focused build with options for p
 
 ## Compatibility and installation
 
-Android version requirements and installation guidance will be documented with each release. Before installing, read the release notes and confirm that the build is intended for your device. Only download project builds from the Releases page.
+Android version requirements and installation guidance will be documented with each release. Before installing, read the release notes and confirm that the build is intended for your device. Download project builds from the Releases page or Orion Store.
 
 ## Support
 
